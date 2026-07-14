@@ -1,0 +1,13 @@
+name: Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail with a custom message
+        run: |
+          echo "::error::MON MESSAGE PERSONNALISE ABC123"
+          exit 1
